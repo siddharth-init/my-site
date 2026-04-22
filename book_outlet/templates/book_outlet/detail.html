@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block content %}
+<h1>Book Detail</h1>
+
+<p>Title: {{ book.title }}</p>
+<p>Author: {{ book.author }}</p>
+<p>Rating: {{ book.rating }}</p>
+
+{% if book.is_best_seller %}
+<p>This book is a best seller!</p>
+{% else %}
+<p>This book is NOT a best seller!</p>
+{% endif %}
+
+{% endblock %}
