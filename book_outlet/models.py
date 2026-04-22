@@ -4,7 +4,7 @@ from django.urls import reverse
 from django.utils.text import slugify
 
 
-# Create your models here.
+# Create your models here .....
 
 
 class Country(models.Model):
